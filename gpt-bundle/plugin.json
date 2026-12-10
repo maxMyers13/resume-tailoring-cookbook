@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Maxwell Myers"
+  },
+  "description": "Helps you tailor your resume to any job by identifying missing information, asking clear follow-up questions, and rewriting your bullets with stronger, more specific results. Results are ALWAYS based on your real experience.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Education & Research",
+        "composerIcon": "./assets/gpt-icon.png",
+        "defaultPrompt": [
+          "Start tailoring (paste job description)",
+          "How do I use this?"
+        ],
+        "developerName": "Maxwell Myers",
+        "displayName": "Pathion Resume Tailor",
+        "logo": "./assets/gpt-icon.png",
+        "longDescription": "Helps you tailor your resume to any job by identifying missing information, asking clear follow-up questions, and rewriting your bullets with stronger, more specific results. Results are ALWAYS based on your real experience.",
+        "shortDescription": "Helps you tailor your resume to any job by identifying missing information, asking clear follow-up questions, and rewriting your bullets with stronger, more specific results. Results are ALWAYS based on your real experience."
+      }
+    }
+  },
+  "name": "gpt-db7ea1f364841d02bcc8fbe0bd442f37",
+  "version": "0.4.1+bundle.9bc0fb4f3817810fda6036e3108439e5"
+}

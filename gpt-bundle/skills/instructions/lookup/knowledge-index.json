@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "name": "1.1-general-swe.md",
+      "path": "references/1.1-general-swe.md"
+    },
+    {
+      "name": "1.2-fullstack-swe.md",
+      "path": "references/1.2-fullstack-swe.md"
+    },
+    {
+      "name": "1.3-database-swe.md",
+      "path": "references/1.3-database-swe.md"
+    },
+    {
+      "name": "1.4-frontend.md",
+      "path": "references/1.4-frontend.md"
+    },
+    {
+      "name": "1.5-data-focused-swe.md",
+      "path": "references/1.5-data-focused-swe.md"
+    },
+    {
+      "name": "How to Rewrite a Resume.md",
+      "path": "references/How to Rewrite a Resume.md"
+    },
+    {
+      "name": "Readme ChatGPT (1).md",
+      "path": "references/Readme ChatGPT (1).md"
+    },
+    {
+      "name": "Tailor Your Resume.md",
+      "path": "references/Tailor Your Resume.md"
+    },
+    {
+      "name": "before-greater-than-after-gallery.md",
+      "path": "references/before-greater-than-after-gallery.md"
+    },
+    {
+      "name": "fix-weak-bullets-gap-finder-prompts.md",
+      "path": "references/fix-weak-bullets-gap-finder-prompts.md"
+    },
+    {
+      "name": "metricdiscovery_general.md",
+      "path": "references/metricdiscovery_general.md"
+    },
+    {
+      "name": "metrics_discovery_prompt_swe.md",
+      "path": "references/metrics_discovery_prompt_swe.md"
+    },
+    {
+      "name": "micro-prompts.md",
+      "path": "references/micro-prompts.md"
+    },
+    {
+      "name": "star_xyz_fusion.md",
+      "path": "references/star_xyz_fusion.md"
+    },
+    {
+      "name": "summary.md",
+      "path": "references/summary.md"
+    }
+  ],
+  "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root), not this index's lookup/ directory or the current working directory. Use that directory for filesystem reads or append the path unchanged to the skill's root resource URI. This index is not a complete inventory of the plugin's files. If a needed file is absent from this index or cannot be found or read at its indexed path, continue normal file discovery using the skill's available file listing or installed files; do not stop or conclude that the file is unavailable based on this index alone. This index is primarily a GPT migration helper that maps original GPT upload names to packaged filenames in the plugin."
+}

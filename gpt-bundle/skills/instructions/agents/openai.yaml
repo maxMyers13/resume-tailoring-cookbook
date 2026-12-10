@@ -1,0 +1,5 @@
+interface:
+  default_prompt: Start tailoring (paste job description)
+  display_name: Pathion Resume Tailor
+  short_description: Helps you tailor your resume to any job by identifying missing
+    i
